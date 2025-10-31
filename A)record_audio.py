@@ -3,7 +3,7 @@ import wave
 import ffmpeg
 
 # Configuration
-samplerate = 16000
+samplerate = 16000999
 channels = 1
 blocksize = 1024
 audio_filename = "recorded_audio.wav"
